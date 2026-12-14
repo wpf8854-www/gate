@@ -5,7 +5,9 @@ name: VPN Gate Node Check
 # 单次检测约消耗 150~200 次请求（全天仅占 ~2%）；仓库连续 60 天无提交会自动暂停定时任务。
 
 on:
-  # schedule:
+  schedule:
+    - cron: '0 */2 * * *'
+  workflow_dispatch:
   #   - cron: '0 */2 * * *'
   workflow_dispatch:
     inputs:
